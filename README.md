@@ -10,7 +10,7 @@ locations, a live EOL reference table, and the self-check script.
 
 Companion piece (the narrative version — `requests`, `black` and `pytest` all currently target
 a Python that died two months ago): [dev.to/ronin13 — requests, black and pytest All Target a
-Dead Python Version](https://dev.to/ronin13/requests-black-and-pytest-all-target-a-dead-python-version).
+Dead Python Version](https://dev.to/ronin13/requests-black-and-pytest-all-target-a-dead-python-version-1650).
 
 ## Where the field lives, per registry
 
